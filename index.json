@@ -373,5 +373,15 @@
         "hash": "bf713dcb1359caa21ef9a7e7e7fec7e25ddcb22a3696359b39107acff2c9db70"
       }
     }
+  },
+  "76561198770798334": {
+    "steamid": "76561198770798334",
+    "name": "rent 21",
+    "display": "Rent 21",
+    "assets": {
+      "skin": {
+        "hash": "10f9e5ac81aee15348b3dc4cb9bf25b863034dbaa6e6619b59082ef09762af51"
+      }
+    }
   }
 }
