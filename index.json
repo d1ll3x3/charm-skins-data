@@ -435,5 +435,15 @@
         "hash": "605783d62d2ad1b58fbb5c482c1ef3e7c2917578262c68ae6e993b17d85be90d"
       }
     }
+  },
+  "76561198600136168": {
+    "steamid": "76561198600136168",
+    "name": "molly hop",
+    "display": "Molly Hop",
+    "assets": {
+      "skin": {
+        "hash": "5d25b2e658478bd45f28af56c30a759d5e0190ff75eac023fb2e5bce953cf032"
+      }
+    }
   }
 }
