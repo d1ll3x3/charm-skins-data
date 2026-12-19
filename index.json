@@ -425,5 +425,15 @@
         "hash": "f59c384765ce475b98d579b3b8b09610139f6381db57ba67be7303bf22ffff5f"
       }
     }
+  },
+  "76561197983999638": {
+    "steamid": "76561197983999638",
+    "name": "jamesp1989",
+    "display": "Jamesp1989",
+    "assets": {
+      "skin": {
+        "hash": "605783d62d2ad1b58fbb5c482c1ef3e7c2917578262c68ae6e993b17d85be90d"
+      }
+    }
   }
 }
