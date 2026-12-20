@@ -358,6 +358,9 @@
       },
       "emission": {
         "hash": "bf713dcb1359caa21ef9a7e7e7fec7e25ddcb22a3696359b39107acff2c9db70"
+      },
+      "charm": {
+        "hash": "e4995b04a6be6b094a145ffb9ae6a82d8ac690547c71cd5ba1f7d7deae014f48"
       }
     }
   },
