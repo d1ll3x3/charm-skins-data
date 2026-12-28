@@ -444,5 +444,15 @@
         "hash": "7d4b238112e6d302cc64d80c4bc57650054fed208f9babb87bcf60f53fc5dc1d"
       }
     }
+  },
+  "76561198819018242": {
+    "steamid": "76561198819018242",
+    "name": "maidensvt",
+    "display": "MaidensVT",
+    "assets": {
+      "skin": {
+        "hash": "b807e59ebf09dac67ee6d3e060dcf52d560e21df65e127429ee53da0bc7e0d12"
+      }
+    }
   }
 }
