@@ -454,5 +454,15 @@
         "hash": "cdb0de7513610565fe52377d3b6ca49688a963ea26fa9de1b6ad86c396c324e3"
       }
     }
+  },
+  "76561198977106568": {
+    "steamid": "76561198977106568",
+    "name": "frooty",
+    "display": "Frooty",
+    "assets": {
+      "skin": {
+        "hash": "465d93acf18911ad5e7a463b9187f3dc6a1940a4e888d0f04ecb3e2376d64fb9"
+      }
+    }
   }
 }
